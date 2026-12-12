@@ -1,0 +1,7 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Local documents not part of the code
+*.pdf
+*.tex
