@@ -1,0 +1,19 @@
+# Core numerics / data
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+
+# RL
+# On GPU machines install the CUDA build of torch first (see README).
+torch>=2.1
+stable-baselines3>=2.0
+gymnasium>=0.29
+
+# Market data and indicators
+yfinance>=0.2.40
+finta==1.3
+
+
+# Figures
+matplotlib>=3.7
+seaborn>=0.13

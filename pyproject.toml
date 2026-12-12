@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-investing-project"
+version = "2.0.0"
+description = "PPO trading agent on numeric feature windows vs. rule-based benchmarks, with walk-forward cross-validation"
+readme = "README.md"
+authors = [{ name = "Tyler Leake" }]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+
+[project.scripts]
+rl-investing = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
