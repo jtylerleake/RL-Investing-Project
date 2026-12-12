@@ -1,0 +1,126 @@
+{
+  "sweep": "exp3_sequential",
+  "created": "2026-12-08T21:04:48",
+  "criterion": "mean over seeds of the final checkpoint's mean validation log return (ties: fewer training seconds)",
+  "winner": "gamma-0_penalty-2",
+  "upstream_carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001,
+    "Rollout steps": 1008,
+    "Checkpoint frequency": 1
+  },
+  "carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001,
+    "Rollout steps": 1008,
+    "Checkpoint frequency": 1,
+    "Gamma": 0.0,
+    "Drawdown penalty": 2.0
+  },
+  "ranking": [
+    {
+      "variant": "gamma-0_penalty-2",
+      "mean": -0.06403921430884818,
+      "std": 0.03626233716131986,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.0929656501670639,
+        "1": -0.023357623474339846,
+        "2": -0.07579436928514081
+      },
+      "training_seconds": 608.7333333333332,
+      "overrides": {
+        "Gamma": 0.0,
+        "Drawdown penalty": 2.0
+      }
+    },
+    {
+      "variant": "gamma-0.9_penalty-2",
+      "mean": -0.10023803646991199,
+      "std": 0.016239502918779535,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.11880132975322358,
+        "1": -0.08865974838750666,
+        "2": -0.09325303126900572
+      },
+      "training_seconds": 599.4666666666667,
+      "overrides": {
+        "Gamma": 0.9,
+        "Drawdown penalty": 2.0
+      }
+    },
+    {
+      "variant": "gamma-0_penalty-0",
+      "mean": -0.12989960912075285,
+      "std": 0.023961574683081775,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.12978487100040484,
+        "1": -0.10599560952916347,
+        "2": -0.15391834683269026
+      },
+      "training_seconds": 602.2666666666667,
+      "overrides": {
+        "Gamma": 0.0,
+        "Drawdown penalty": 0.0
+      }
+    },
+    {
+      "variant": "gamma-0.9_penalty-0.5",
+      "mean": -0.15074700783253303,
+      "std": 0.08950830961609314,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.12630192635651505,
+        "1": -0.07600078415449706,
+        "2": -0.24993831298658695
+      },
+      "training_seconds": 607.7,
+      "overrides": {
+        "Gamma": 0.9,
+        "Drawdown penalty": 0.5
+      }
+    },
+    {
+      "variant": "gamma-0.9_penalty-0",
+      "mean": -0.17478571573893964,
+      "std": 0.021441967689895678,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.15414085158021903,
+        "1": -0.17327175620955745,
+        "2": -0.19694453942704246
+      },
+      "training_seconds": 605.2666666666667,
+      "overrides": {
+        "Gamma": 0.9,
+        "Drawdown penalty": 0.0
+      }
+    },
+    {
+      "variant": "gamma-0_penalty-0.5",
+      "mean": -0.2350168276754586,
+      "std": 0.04063511668998714,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": -0.2706400166278241,
+        "1": -0.24365242615158964,
+        "2": -0.19075804024696197
+      },
+      "training_seconds": 612.5999999999999,
+      "overrides": {
+        "Gamma": 0.0,
+        "Drawdown penalty": 0.5
+      }
+    }
+  ]
+}

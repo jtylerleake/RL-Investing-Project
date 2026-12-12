@@ -1,0 +1,191 @@
+{
+  "sweep": "exp1a_arch_lr",
+  "created": "2026-11-12T04:20:57",
+  "criterion": "mean over seeds of the final checkpoint's mean validation log return (ties: fewer training seconds)",
+  "winner": "arch-large_lr-1e-4",
+  "upstream_carry": {},
+  "carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001
+  },
+  "ranking": [
+    {
+      "variant": "arch-large_lr-1e-4",
+      "mean": 2.7051480562168044,
+      "std": 0.1602356639051871,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.870399853479482,
+        "1": 2.6945940010004024,
+        "2": 2.5504503141705284
+      },
+      "training_seconds": 612.5666666666666,
+      "overrides": {
+        "Net arch": [
+          256,
+          256,
+          256
+        ],
+        "Learning rate": 0.0001
+      }
+    },
+    {
+      "variant": "arch-small_lr-3e-4",
+      "mean": 2.3452639340895707,
+      "std": 0.2386775962057384,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.098213405119164,
+        "1": 2.362999208348235,
+        "2": 2.5745791888013128
+      },
+      "training_seconds": 242.70000000000002,
+      "overrides": {
+        "Net arch": [
+          64,
+          64
+        ],
+        "Learning rate": 0.0003
+      }
+    },
+    {
+      "variant": "arch-medium_lr-1e-4",
+      "mean": 2.310902956677857,
+      "std": 0.13101683927257302,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.2987593296721256,
+        "1": 2.186380699046791,
+        "2": 2.447568841314655
+      },
+      "training_seconds": 309.43333333333334,
+      "overrides": {
+        "Net arch": [
+          128,
+          128
+        ],
+        "Learning rate": 0.0001
+      }
+    },
+    {
+      "variant": "arch-medium_lr-3e-4",
+      "mean": 2.216607924877085,
+      "std": 0.32589560833478387,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.1161425604605237,
+        "1": 1.9527737663549496,
+        "2": 2.5809074478157816
+      },
+      "training_seconds": 308.59999999999997,
+      "overrides": {
+        "Net arch": [
+          128,
+          128
+        ],
+        "Learning rate": 0.0003
+      }
+    },
+    {
+      "variant": "arch-small_lr-1e-4",
+      "mean": 2.0316227193928267,
+      "std": 0.04147236261700618,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.992523955146283,
+        "1": 2.0272258734867963,
+        "2": 2.075118329545401
+      },
+      "training_seconds": 242.5333333333333,
+      "overrides": {
+        "Net arch": [
+          64,
+          64
+        ],
+        "Learning rate": 0.0001
+      }
+    },
+    {
+      "variant": "arch-large_lr-3e-4",
+      "mean": 1.8142769630004043,
+      "std": 0.2456376777820741,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.5347892654168827,
+        "1": 1.9958877309619172,
+        "2": 1.9121538926224129
+      },
+      "training_seconds": 610.9666666666667,
+      "overrides": {
+        "Net arch": [
+          256,
+          256,
+          256
+        ],
+        "Learning rate": 0.0003
+      }
+    },
+    {
+      "variant": "arch-small_lr-1e-3",
+      "mean": 1.712199133915122,
+      "std": 0.10646104118197049,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.8236062160686672,
+        "1": 1.7014989240936471,
+        "2": 1.611492261583051
+      },
+      "training_seconds": 241.9666666666667,
+      "overrides": {
+        "Net arch": [
+          64,
+          64
+        ],
+        "Learning rate": 0.001
+      }
+    },
+    {
+      "variant": "arch-medium_lr-1e-3",
+      "mean": 1.3619272829967712,
+      "std": 0.10032761482467759,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.4776950282935741,
+        "1": 1.3077853561095725,
+        "2": 1.3003014645871669
+      },
+      "training_seconds": 308.8,
+      "overrides": {
+        "Net arch": [
+          128,
+          128
+        ],
+        "Learning rate": 0.001
+      }
+    },
+    {
+      "variant": "arch-large_lr-1e-3",
+      "mean": 1.0149677309159972,
+      "std": 0.20869523758586753,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.2260500698680734,
+        "1": 0.8087444536555454,
+        "2": 1.010108669224373
+      },
+      "training_seconds": 613.0333333333333,
+      "overrides": {
+        "Net arch": [
+          256,
+          256,
+          256
+        ],
+        "Learning rate": 0.001
+      }
+    }
+  ]
+}

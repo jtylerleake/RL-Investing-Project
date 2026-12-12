@@ -1,0 +1,490 @@
+{
+  "sweep": "exp2_horizon",
+  "created": "2026-11-12T05:20:25",
+  "criterion": "mean over seeds of the final checkpoint's mean validation log return (ties: fewer training seconds)",
+  "winner": "gamma-0.95_lam-0.8_eplen-21",
+  "upstream_carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001,
+    "Rollout steps": 1008,
+    "Checkpoint frequency": 1
+  },
+  "carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001,
+    "Rollout steps": 1008,
+    "Checkpoint frequency": 1,
+    "Gamma": 0.95,
+    "GAE lambda": 0.8,
+    "Training episode length": 21
+  },
+  "ranking": [
+    {
+      "variant": "gamma-0.95_lam-0.8_eplen-21",
+      "mean": 3.4256463646789945,
+      "std": 0.11752482458242995,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.5530089802666565,
+        "1": 3.402537923509708,
+        "2": 3.3213921902606196
+      },
+      "training_seconds": 736.7333333333332,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.8,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.95_eplen-21",
+      "mean": 3.2825863024129927,
+      "std": 0.27175217293939224,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.595540606603279,
+        "1": 3.1062610744952006,
+        "2": 3.145957226140498
+      },
+      "training_seconds": 741.9,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.95,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.8_eplen-63",
+      "mean": 3.2817039357855946,
+      "std": 0.11747385656732862,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.1851624313893994,
+        "1": 3.4124968693865783,
+        "2": 3.2474525065808053
+      },
+      "training_seconds": 733.0666666666666,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.8,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.8_eplen-63",
+      "mean": 3.263575565066617,
+      "std": 0.038891422563413304,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.3084636145283777,
+        "1": 3.239973952047585,
+        "2": 3.242289128623888
+      },
+      "training_seconds": 734.6666666666666,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.8,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.8_eplen-63",
+      "mean": 3.205483983175473,
+      "std": 0.0494788846627925,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.168329366267294,
+        "1": 3.186473915300818,
+        "2": 3.2616486679583088
+      },
+      "training_seconds": 731.7333333333332,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.8,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.95_eplen-63",
+      "mean": 3.1979387912889856,
+      "std": 0.1799872188689171,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.4046653516567855,
+        "1": 3.076041869125124,
+        "2": 3.113109153085049
+      },
+      "training_seconds": 734.2666666666668,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.95,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.8_eplen-21",
+      "mean": 3.1900966022555863,
+      "std": 0.12246067994449936,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.083608241870956,
+        "1": 3.1627691375632776,
+        "2": 3.3239124273325253
+      },
+      "training_seconds": 746.8333333333334,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.8,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.8_eplen-21",
+      "mean": 3.139096316748074,
+      "std": 0.06884021075142466,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.1220236222866182,
+        "1": 3.080398989795623,
+        "2": 3.2148663381619813
+      },
+      "training_seconds": 745.4,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.8,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.99_eplen-21",
+      "mean": 3.0563673686128054,
+      "std": 0.3354173068389202,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.1451269466677525,
+        "1": 2.685497039592662,
+        "2": 3.3384781195780016
+      },
+      "training_seconds": 731.4,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.99,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.8_eplen-252",
+      "mean": 3.0198237076797176,
+      "std": 0.12628539907981937,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.0607202768599593,
+        "1": 3.1205926041849907,
+        "2": 2.878158241994203
+      },
+      "training_seconds": 724.9333333333334,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.8,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.99_eplen-63",
+      "mean": 2.9182365282246963,
+      "std": 0.09107427614506845,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 3.0190296493735373,
+        "1": 2.8418575924287053,
+        "2": 2.8938223428718466
+      },
+      "training_seconds": 726.1666666666666,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.99,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.95_eplen-63",
+      "mean": 2.9150387689592296,
+      "std": 0.06445592207366177,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.9679925855580502,
+        "1": 2.933855192079354,
+        "2": 2.8432685292402846
+      },
+      "training_seconds": 742.4333333333334,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.95,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.8_eplen-252",
+      "mean": 2.891728640280034,
+      "std": 0.16800408850880164,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.7151278156266097,
+        "1": 2.910498589466687,
+        "2": 3.049559515746805
+      },
+      "training_seconds": 616.1333333333333,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.8,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.8_eplen-252",
+      "mean": 2.8756666051409936,
+      "std": 0.0785625031750374,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.8986054340334446,
+        "1": 2.7881878195494294,
+        "2": 2.9402065618401076
+      },
+      "training_seconds": 737.6666666666666,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.8,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.95_eplen-21",
+      "mean": 2.831637278020463,
+      "std": 0.10353001486215963,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.8064677831725398,
+        "1": 2.945431394448407,
+        "2": 2.7430126564404422
+      },
+      "training_seconds": 639.4333333333334,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.95,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.99_eplen-21",
+      "mean": 2.782159236596914,
+      "std": 0.1672581667304242,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.962425199986299,
+        "1": 2.6319976686245568,
+        "2": 2.7520548411798864
+      },
+      "training_seconds": 746.8666666666668,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.99,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.95_eplen-63",
+      "mean": 2.739934650179442,
+      "std": 0.14196917685452362,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.8750668360322242,
+        "1": 2.752740918402503,
+        "2": 2.5919961961035995
+      },
+      "training_seconds": 620.0666666666666,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.95,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.99_eplen-21",
+      "mean": 2.7127450757823794,
+      "std": 0.06610509779437067,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.649491603794707,
+        "1": 2.7073700190421888,
+        "2": 2.781373604510242
+      },
+      "training_seconds": 628.5666666666666,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.99,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.95_eplen-21",
+      "mean": 2.711560966783676,
+      "std": 0.03630306126692438,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.684857599111477,
+        "1": 2.7528967509907467,
+        "2": 2.696928550248805
+      },
+      "training_seconds": 743.3000000000001,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.95,
+        "Training episode length": 21
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.95_eplen-252",
+      "mean": 2.677651219010776,
+      "std": 0.09006574162757436,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.6693390537324833,
+        "1": 2.592029694496386,
+        "2": 2.771584908803459
+      },
+      "training_seconds": 733.2333333333332,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.95,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.95_lam-0.99_eplen-252",
+      "mean": 2.6346844796558035,
+      "std": 0.15228469908688722,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.5981747089980662,
+        "1": 2.503973237758134,
+        "2": 2.8019054922112114
+      },
+      "training_seconds": 725.9,
+      "overrides": {
+        "Gamma": 0.95,
+        "GAE lambda": 0.99,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.95_eplen-252",
+      "mean": 2.5516117277187096,
+      "std": 0.05353687844730632,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.499541299509397,
+        "1": 2.6065034875878155,
+        "2": 2.548790396058916
+      },
+      "training_seconds": 733.2333333333332,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.95,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.95_eplen-252",
+      "mean": 2.503699953855778,
+      "std": 0.193076522172247,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.7186437180308154,
+        "1": 2.4474913831695884,
+        "2": 2.3449647603669304
+      },
+      "training_seconds": 617.6666666666667,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.95,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.99_eplen-63",
+      "mean": 2.377068542069696,
+      "std": 0.2507323832373088,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.160746838120772,
+        "1": 2.6518739808279364,
+        "2": 2.31858480726038
+      },
+      "training_seconds": 735.1333333333333,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.99,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.99_eplen-63",
+      "mean": 2.2804487586307296,
+      "std": 0.2699927321085182,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.5432682676082754,
+        "1": 2.2942647066433506,
+        "2": 2.003813301640563
+      },
+      "training_seconds": 620.9666666666667,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.99,
+        "Training episode length": 63
+      }
+    },
+    {
+      "variant": "gamma-0.99_lam-0.99_eplen-252",
+      "mean": 2.0333525483033132,
+      "std": 0.23118996730189809,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.1724587727623734,
+        "1": 2.1611212410488343,
+        "2": 1.766477631098733
+      },
+      "training_seconds": 733.0333333333334,
+      "overrides": {
+        "Gamma": 0.99,
+        "GAE lambda": 0.99,
+        "Training episode length": 252
+      }
+    },
+    {
+      "variant": "gamma-0.997_lam-0.99_eplen-252",
+      "mean": 1.917915226289984,
+      "std": 0.27014049188766326,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.771750153438277,
+        "1": 2.2296454401945844,
+        "2": 1.7523500852370903
+      },
+      "training_seconds": 613.8666666666667,
+      "overrides": {
+        "Gamma": 0.997,
+        "GAE lambda": 0.99,
+        "Training episode length": 252
+      }
+    }
+  ]
+}

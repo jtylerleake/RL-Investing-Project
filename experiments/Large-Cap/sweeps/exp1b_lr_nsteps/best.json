@@ -1,0 +1,179 @@
+{
+  "sweep": "exp1b_lr_nsteps",
+  "created": "2026-11-12T04:39:48",
+  "criterion": "mean over seeds of the final checkpoint's mean validation log return (ties: fewer training seconds)",
+  "winner": "lr-1e-4_nsteps-1008",
+  "upstream_carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001
+  },
+  "carry": {
+    "Net arch": [
+      256,
+      256,
+      256
+    ],
+    "Learning rate": 0.0001,
+    "Rollout steps": 1008,
+    "Checkpoint frequency": 1
+  },
+  "ranking": [
+    {
+      "variant": "lr-1e-4_nsteps-1008",
+      "mean": 2.9150387689592296,
+      "std": 0.06445592207366177,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.9679925855580502,
+        "1": 2.933855192079354,
+        "2": 2.8432685292402846
+      },
+      "training_seconds": 690.4333333333334,
+      "overrides": {
+        "Learning rate": 0.0001,
+        "Rollout steps": 1008,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-1e-4_nsteps-252",
+      "mean": 2.7051480562168044,
+      "std": 0.1602356639051871,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.870399853479482,
+        "1": 2.6945940010004024,
+        "2": 2.5504503141705284
+      },
+      "training_seconds": 711.0666666666666,
+      "overrides": {
+        "Learning rate": 0.0001,
+        "Rollout steps": 252,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-1e-4_nsteps-63",
+      "mean": 2.279803943788942,
+      "std": 0.2590491011614622,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.1050600353504683,
+        "1": 2.1569263756298955,
+        "2": 2.577425420386462
+      },
+      "training_seconds": 765.6,
+      "overrides": {
+        "Learning rate": 0.0001,
+        "Rollout steps": 63,
+        "Checkpoint frequency": 4
+      }
+    },
+    {
+      "variant": "lr-3e-4_nsteps-1008",
+      "mean": 2.1287571525478293,
+      "std": 0.250487924382335,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 2.413790153249439,
+        "1": 2.0288005117438725,
+        "2": 1.943680792650176
+      },
+      "training_seconds": 691.1666666666666,
+      "overrides": {
+        "Learning rate": 0.0003,
+        "Rollout steps": 1008,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-3e-4_nsteps-252",
+      "mean": 1.8142769630004043,
+      "std": 0.2456376777820741,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.5347892654168827,
+        "1": 1.9958877309619172,
+        "2": 1.9121538926224129
+      },
+      "training_seconds": 716.9,
+      "overrides": {
+        "Learning rate": 0.0003,
+        "Rollout steps": 252,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-3e-4_nsteps-63",
+      "mean": 1.614369769982675,
+      "std": 0.3277276226938391,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.9551946902358,
+        "1": 1.5863798325742329,
+        "2": 1.3015347871379919
+      },
+      "training_seconds": 767.6333333333333,
+      "overrides": {
+        "Learning rate": 0.0003,
+        "Rollout steps": 63,
+        "Checkpoint frequency": 4
+      }
+    },
+    {
+      "variant": "lr-1e-3_nsteps-1008",
+      "mean": 1.465740867529717,
+      "std": 0.1294772531881857,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.4355620156016624,
+        "1": 1.3540182800037524,
+        "2": 1.6076423069837367
+      },
+      "training_seconds": 698.6999999999999,
+      "overrides": {
+        "Learning rate": 0.001,
+        "Rollout steps": 1008,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-1e-3_nsteps-252",
+      "mean": 1.0149677309159972,
+      "std": 0.20869523758586753,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 1.2260500698680734,
+        "1": 0.8087444536555454,
+        "2": 1.010108669224373
+      },
+      "training_seconds": 711.0666666666666,
+      "overrides": {
+        "Learning rate": 0.001,
+        "Rollout steps": 252,
+        "Checkpoint frequency": 1
+      }
+    },
+    {
+      "variant": "lr-1e-3_nsteps-63",
+      "mean": 0.9049640778537761,
+      "std": 0.34008015369497263,
+      "n_seeds": 3,
+      "by_seed": {
+        "0": 0.518886954845403,
+        "1": 1.0358507909994512,
+        "2": 1.160154487716474
+      },
+      "training_seconds": 764.1333333333332,
+      "overrides": {
+        "Learning rate": 0.001,
+        "Rollout steps": 63,
+        "Checkpoint frequency": 4
+      }
+    }
+  ]
+}
